@@ -1,0 +1,15 @@
+streamlit
+google-generativeai
+python-dotenv
+pdf2image
+pandas
+numpy
+scikit-learn
+flask
+fastapi
+uvicorn
+tensorflow
+torch
+xgboost
+mlflow
+python-dotenv
